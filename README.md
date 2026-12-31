@@ -3,6 +3,14 @@
 
 **An End-to-End Financial Analytics Solution using MySQL and Power BI**
 
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-1E3A8A?style=for-the-badge)
+
 An interactive Business Intelligence solution designed to monitor credit card financial performance, analyse customer behaviour, and track weekly revenue trends through SQL-driven data integration and Power BI dashboards.
 
 The solution incorporates **SQL-based incremental data loading**, enabling new transaction and customer records to be integrated into existing database tables and reflected in the dashboard through data refresh.
